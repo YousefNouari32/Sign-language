@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "266399792755",
+    "project_id": "longagesigne",
+    "storage_bucket": "longagesigne.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:266399792755:android:025f70fbbb8c63c628f406",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_signelongage"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEKvWO3-5vprlRo6dwqauPdp3cali2g0w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
